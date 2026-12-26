@@ -1,5 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/diegohugo21-maker/orbytto-downloads/releases"
+  "versionCode": 9,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/diegohugo21-maker/orbytto-downloads/main/aproximatap.apk.b64",
+  "apkSha256": "00b9da31faf5b99921b2d1620a1a5aa204821bf2323bad15db1b5e381b7f1263"
 }
