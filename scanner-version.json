@@ -1,6 +1,6 @@
 {
-  "versionCode": 2000,
-  "versionName": "1.1",
-  "apkUrl": "https://raw.githubusercontent.com/diegohugo21-maker/orbytto-downloads/main/express-scanner.apk.b64",
-  "apkSha256": "446b09160716385b5e27f1788f4eb8bc7972a87aa8deceee6c72ae257a2892da"
+  "versionCode": 2001,
+  "versionName": "1.2",
+  "apkUrl": "https://cdn.jsdelivr.net/combine/gh/diegohugo21-maker/orbytto-downloads@3f0f861e2b2d779a41b9ff1a725000dfa41f65db/express-scanner-apk-partes/parte-01.b64,gh/diegohugo21-maker/orbytto-downloads@3f0f861e2b2d779a41b9ff1a725000dfa41f65db/express-scanner-apk-partes/parte-02.b64,gh/diegohugo21-maker/orbytto-downloads@3f0f861e2b2d779a41b9ff1a725000dfa41f65db/express-scanner-apk-partes/parte-03.b64,gh/diegohugo21-maker/orbytto-downloads@3f0f861e2b2d779a41b9ff1a725000dfa41f65db/express-scanner-apk-partes/parte-04.b64",
+  "apkSha256": "3e6e0e996f0922dcd7c71fd945f37fb889d6f560c8638a95b503e054c660090b"
 }
